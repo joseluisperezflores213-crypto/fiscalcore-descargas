@@ -4,86 +4,131 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Descarga FiscalCore para Windows de 64 bits. Consulta las versiones del piloto, la guía de instalación y los recursos del ecosistema.">
-  <meta name="theme-color" content="#0e2621">
+  <meta name="theme-color" content="#f7f8fc">
   <title>FiscalCore · Programas y descargas para Windows</title>
-  <link rel="stylesheet" href="styles.css?v=1.0.4">
+  <link rel="icon" href="marca.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=workspace10">
+  <script src="theme.js?v=workspace10"></script>
 </head>
 <body>
   <header class="header">
     <div class="shell header-inner">
       <a class="brand" href="index.html" aria-label="Inicio de FiscalCore">
-        <span class="brand-icon" aria-hidden="true"></span>
+        <img class="brand-icon" src="marca.svg" alt="" width="36" height="36">
         <span>FiscalCore</span>
       </a>
-      <nav aria-label="Navegación principal">
+      <nav class="site-nav" id="site-navigation" aria-label="Navegación principal">
         <a href="#ecosistema">Ecosistema</a>
         <a href="#versiones">Versiones</a>
         <a href="#instalacion">Guía de instalación</a>
       </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Cambiar tema" aria-pressed="false" hidden>
+          <svg class="theme-symbol sun-symbol" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/></svg>
+          <svg class="theme-symbol moon-symbol" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11z"/></svg>
+          <span class="theme-label">Claro</span>
+        </button>
+        <a class="button header-download" href="https://github.com/joseluisperezflores213-crypto/fiscalcore-descargas/releases/download/v1.0.14-piloto/FiscalCore-Setup-1.0.14.exe">
+          <span class="download-icon" aria-hidden="true"></span>Descargar
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú" aria-controls="site-navigation" aria-expanded="false" hidden><span></span><span></span><span></span></button>
+      </div>
     </div>
   </header>
 
   <main>
-    <section class="hero" aria-labelledby="title">
+    <section class="hero" id="inicio" aria-labelledby="title">
       <div class="shell hero-inner">
         <div>
           <p class="edition"><span aria-hidden="true"></span>Piloto gratuito · Versión 1.0.14</p>
           <h1 id="title">Tus CFDI, en <em>tu computadora.</em></h1>
-          <p class="lead">Organiza tus expedientes y consulta tus reportes con FiscalCore. Tus archivos se guardan en el equipo donde instalas el programa.</p>
-          <a class="button" href="https://github.com/joseluisperezflores213-crypto/fiscalcore-descargas/releases/download/v1.0.14-piloto/FiscalCore-Setup-1.0.14.exe">
+          <p class="lead">Organiza expedientes, descarga CFDI y visores del SAT y genera reportes de Excel y PDF. Tus archivos se guardan en el equipo donde instalas FiscalCore.</p>
+          <div class="hero-actions"><a class="button" href="https://github.com/joseluisperezflores213-crypto/fiscalcore-descargas/releases/download/v1.0.14-piloto/FiscalCore-Setup-1.0.14.exe">
             <span class="download-icon" aria-hidden="true"></span>
             Descargar para Windows
-          </a>
-          <p class="download-info">Windows de 64 bits · Instalador .exe sin firma digital. Windows puede mostrar un aviso de SmartScreen.</p>
+          </a><a class="button button-outline" href="#programas">Ver el programa <span aria-hidden="true">→</span></a></div>
+          <ul class="environment"><li>Windows de 64 bits</li><li><span class="check-symbol" aria-hidden="true"></span>Datos en tu equipo</li></ul>
+          <p class="download-info">Instalador .exe sin firma digital. Windows puede mostrar un aviso de SmartScreen.</p>
         </div>
 
-        <div class="illustration" aria-hidden="true">
-          <div class="workspace">
+        <figure class="illustration">
+          <div class="workspace" aria-hidden="true">
             <div class="workspace-bar">
-              <span class="brand-icon"></span>
+              <img src="marca.svg" alt="" class="preview-logo" width="24" height="24">
               <strong>FiscalCore</strong>
+              <span class="preview-context">Expediente Demo</span><span class="preview-period">2026</span>
               <span class="window-buttons"></span>
             </div>
             <div class="workspace-content">
-              <div class="workspace-sidebar"><i></i><i></i><i></i><i></i></div>
-              <div class="workspace-files">
-                <div class="workspace-title">
-                  <span class="folder-symbol"></span>
-                  <span>Expedientes locales</span>
-                </div>
-                <div class="workspace-row"><span class="document-symbol"></span><span>CFDI</span><i></i></div>
-                <div class="workspace-row"><span class="document-symbol"></span><span>Reportes</span><i></i></div>
+              <div class="workspace-sidebar">
+                <span>Inicio</span>
+                <span>Expedientes</span>
+                <span class="preview-active">Comprobantes CFDI</span>
+                <span>Tablero CFDI</span>
+                <span>Visores SAT</span>
+                <span>Configuración</span>
               </div>
+              <div class="workspace-files">
+                <div class="workspace-title">Comprobantes CFDI</div>
+                <div class="preview-tabs"><span>Emitidos</span><span>Recibidos</span><span>Complementos</span></div>
+                <div class="preview-filter">Enero – Diciembre <span>⌄</span></div>
+                <table class="preview-table">
+                  <thead><tr><th>Fecha</th><th>Tipo</th><th>Total</th><th>Estado</th></tr></thead>
+                  <tbody>
+                    <tr><td>05/01/2026</td><td>Ingreso</td><td>$12,480.00</td><td><span class="preview-status">Vigente</span></td></tr>
+                    <tr><td>14/02/2026</td><td>Ingreso</td><td>$4,950.00</td><td><span class="preview-status">Vigente</span></td></tr>
+                    <tr><td>03/03/2026</td><td>Egreso</td><td>$7,320.00</td><td><span class="preview-status cancelled">Cancelado</span></td></tr>
+                    <tr><td>10/04/2026</td><td>Pago</td><td>$0.00</td><td><span class="preview-status">Vigente</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="workspace-tools"><span class="preview-status">e.firma vigente</span><span class="preview-primary">Descargar XML</span><span>Excel</span><span>PDF</span></div>
             </div>
           </div>
-          <div class="local-label">
-            <span class="check-symbol"></span>
-            <span>Datos en tu equipo</span>
-          </div>
-        </div>
+          <figcaption>Vista previa del nuevo diseño · Datos ficticios</figcaption>
+        </figure>
+      </div>
+      <div class="shell">
+        <ul class="feature-strip">
+          <li><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6zM14 3v6h5M9 13h7M9 17h7"/></svg></span><div><strong>CFDI</strong><p>Organiza tus comprobantes.</p></div></li>
+          <li><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg></span><div><strong>Visores SAT</strong><p>Consulta los visores del ejercicio.</p></div></li>
+          <li><span class="feature-icon excel-icon" aria-hidden="true">X</span><div><strong>Reportes</strong><p>Exporta tus XML a Excel y PDF.</p></div></li>
+        </ul>
       </div>
     </section>
 
     <section class="resources shell" id="ecosistema" aria-labelledby="resources-title">
       <h2 id="resources-title">Ecosistema FiscalCore</h2>
+      <p class="section-intro">Herramientas para tu trabajo fiscal.</p>
       <div class="resource-grid">
-        <article class="resource">
+        <article class="resource resource-program">
+          <span class="resource-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg></span>
           <h3 id="programas">Programas</h3>
           <p>FiscalCore de escritorio organiza expedientes, CFDI y reportes en tu computadora.</p>
-          <a class="text-link" href="#versiones">Ver versiones de FiscalCore <span aria-hidden="true">↓</span></a>
+          <a class="button" href="#versiones">Ver versiones de FiscalCore <span aria-hidden="true">→</span></a>
+          <div class="program-preview" aria-hidden="true">
+            <div><img src="marca.svg" alt="" width="28" height="28"><strong>FiscalCore</strong></div>
+            <p><span>▤</span> Comprobantes CFDI <span class="program-check">✓</span></p>
+            <p><span>▣</span> Visores SAT <span class="program-check">✓</span></p>
+            <p><span>⌗</span> Reportes de Excel <span class="program-check">✓</span></p>
+          </div>
         </article>
         <article class="resource">
+          <span class="resource-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 3h6v4h2a2 2 0 1 1 0 4h-2v4h-4v2a2 2 0 1 1-4 0v-2H3V9h4V5a2 2 0 0 1 2-2z"/></svg></span>
           <h3 id="complementos">Complementos</h3>
           <p class="resource-status">Pendientes de publicación.</p>
         </article>
         <article class="resource">
+          <span class="resource-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6zM14 3v6h5M9 13h7M9 17h7"/></svg></span>
           <h3 id="papeles-de-trabajo">Papeles de trabajo</h3>
           <p class="resource-status">Pendientes de publicación.</p>
         </article>
         <article class="resource">
+          <span class="resource-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 4h6a3 3 0 0 1 3 3v14a4 4 0 0 0-4-3H3zM21 4h-6a3 3 0 0 0-3 3v14a4 4 0 0 1 4-3h5z"/></svg></span>
           <h3 id="tutoriales">Tutoriales y guías</h3>
           <p>Instala y activa FiscalCore, y practica la importación con un archivo ficticio.</p>
           <a class="text-link" href="#instalacion">Ir a la guía de instalación <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#ejemplo">Archivo XML de ejemplo <span aria-hidden="true">→</span></a>
         </article>
       </div>
     </section>
@@ -93,7 +138,7 @@
         <h2 id="versions-title">Historial de versiones</h2>
         <p class="versions-intro">Instaladores del piloto para Windows de 64 bits.</p>
         <div class="version-list">
-          <article class="version">
+          <article class="version version-featured">
             <div>
               <h3>FiscalCore 1.0.14 <span class="version-current">Actual</span></h3>
               <p>Descarga automática de Visores SAT en segundo plano. La consulta de CFDI aprovecha los enlaces directos del SAT y descarga hasta 15 XML por página en paralelo cuando están disponibles.</p>
@@ -102,85 +147,105 @@
             </div>
             <a class="version-download" href="https://github.com/joseluisperezflores213-crypto/fiscalcore-descargas/releases/download/v1.0.14-piloto/FiscalCore-Setup-1.0.14.exe">Descargar 1.0.14 <span aria-hidden="true">↓</span></a>
           </article>
-          <article class="version">
-            <div>
-              <h3>FiscalCore 1.0.11</h3>
+          <article class="version version-archive">
+            <details class="version-details">
+              <summary><strong>FiscalCore 1.0.11</strong><span class="version-toggle"><span class="when-closed">Ver cambios</span><span class="when-open">Ocultar cambios</span></span></summary>
+              <div class="version-notes">
               <p>Descarga paralela de hasta 15 XML por página cuando el SAT ofrece enlaces directos verificables, con recuperación individual de los pendientes.</p>
               <p>Configura por expediente el signo de los egresos, la conversión de importes a pesos mexicanos y el desglose de impuestos por tasa o cuota en Excel.</p>
               <p class="migration">Si ya tienes FiscalCore, abre el programa para comprobar la actualización.</p>
-            </div>
+              </div>
+            </details>
             <a class="version-download version-download-previous" href="https://github.com/joseluisperezflores213-crypto/fiscalcore-descargas/releases/download/v1.0.11-piloto/FiscalCore-Setup-1.0.11.exe">Descargar 1.0.11 <span aria-hidden="true">↓</span></a>
           </article>
-          <article class="version">
-            <div>
-              <h3>FiscalCore 1.0.10</h3>
+          <article class="version version-archive">
+            <details class="version-details">
+              <summary><strong>FiscalCore 1.0.10</strong><span class="version-toggle"><span class="when-closed">Ver cambios</span><span class="when-open">Ocultar cambios</span></span></summary>
+              <div class="version-notes">
               <p>Elige la descarga rápida de XML para obtener un Excel sencillo con una hoja por dirección, sin calcular las relaciones de pago.</p>
               <p>Genera el Excel completo con los XML ya guardados o descarga y procesa los comprobantes desde el SAT. El tiempo de descarga depende de la respuesta del portal.</p>
               <p class="migration">Si ya tienes FiscalCore, abre el programa para ver el aviso de actualización. El enlace se abre en tu navegador.</p>
-            </div>
+              </div>
+            </details>
             <a class="version-download version-download-previous" href="https://github.com/joseluisperezflores213-crypto/fiscalcore-descargas/releases/download/v1.0.10-piloto/FiscalCore-Setup-1.0.10.exe">Descargar 1.0.10 <span aria-hidden="true">↓</span></a>
           </article>
-          <article class="version">
-            <div>
-              <h3>FiscalCore 1.0.9</h3>
+          <article class="version version-archive">
+            <details class="version-details">
+              <summary><strong>FiscalCore 1.0.9</strong><span class="version-toggle"><span class="when-closed">Ver cambios</span><span class="when-open">Ocultar cambios</span></span></summary>
+              <div class="version-notes">
               <p>Concilia los CFDI por UUID, incluyendo pagos, vigentes y cancelados. Distingue los comprobantes con XML de los folios observados que todavía no tienen archivo.</p>
               <p>Puedes generar el Excel del expediente después de detener una descarga. El programa recupera los XML válidos pendientes de incorporar y conserva el resultado de la consulta anterior.</p>
               <p class="migration">Si ya tienes FiscalCore, abre el programa para ver el aviso de actualización. El enlace se abre en tu navegador.</p>
-            </div>
+              </div>
+            </details>
             <a class="version-download version-download-previous" href="https://github.com/joseluisperezflores213-crypto/fiscalcore-descargas/releases/download/v1.0.9-piloto/FiscalCore-Setup-1.0.9.exe">Descargar 1.0.9 <span aria-hidden="true">↓</span></a>
           </article>
-          <article class="version">
-            <div>
-              <h3>FiscalCore 1.0.8</h3>
+          <article class="version version-archive">
+            <details class="version-details">
+              <summary><strong>FiscalCore 1.0.8</strong><span class="version-toggle"><span class="when-closed">Ver cambios</span><span class="when-open">Ocultar cambios</span></span></summary>
+              <div class="version-notes">
               <p>Mejora la recuperación y los reintentos en consultas de CFDI del SAT con varias páginas. Si una página falla, intenta continuar con las demás y reutiliza los XML ya guardados por UUID.</p>
               <p>El reporte detalla los motivos de los folios pendientes. Se preparó una prueba con 162 CFDI ficticios y queda pendiente confirmar el comportamiento en el portal real del SAT.</p>
               <p class="migration">Si ya tienes FiscalCore, abre el programa para ver el aviso de actualización. El enlace se abre en tu navegador.</p>
-            </div>
+              </div>
+            </details>
             <a class="version-download version-download-previous" href="https://github.com/joseluisperezflores213-crypto/fiscalcore-descargas/releases/download/v1.0.8-piloto/FiscalCore-Setup-1.0.8.exe">Descargar 1.0.8 <span aria-hidden="true">↓</span></a>
           </article>
-          <article class="version">
-            <div>
-              <h3>FiscalCore 1.0.7</h3>
+          <article class="version version-archive">
+            <details class="version-details">
+              <summary><strong>FiscalCore 1.0.7</strong><span class="version-toggle"><span class="when-closed">Ver cambios</span><span class="when-open">Ocultar cambios</span></span></summary>
+              <div class="version-notes">
               <p>Consulta las páginas de CFDI del SAT antes de descargar, evita repetir XML por UUID y elige comprobantes vigentes, cancelados o ambos.</p>
               <p>El Excel muestra la información de cancelación que proporciona el SAT, incluidos los folios sin XML. Genera un código de recuperación para tu contraseña desde <strong>Mi cuenta</strong>.</p>
               <p class="migration">Si ya tienes una versión anterior, abre FiscalCore para ver el aviso de actualización. El enlace se abre en tu navegador. Las cuentas, los expedientes y sus e.firmas se mantienen en el perfil de Windows; la sincronización entre equipos está en un piloto separado.</p>
-            </div>
+              </div>
+            </details>
             <a class="version-download version-download-previous" href="https://github.com/joseluisperezflores213-crypto/fiscalcore-descargas/releases/download/v1.0.7-piloto/FiscalCore-Setup-1.0.7.exe">Descargar 1.0.7 <span aria-hidden="true">↓</span></a>
           </article>
-          <article class="version">
-            <div>
-              <h3>FiscalCore 1.0.6</h3>
+          <article class="version version-archive">
+            <details class="version-details">
+              <summary><strong>FiscalCore 1.0.6</strong><span class="version-toggle"><span class="when-closed">Ver cambios</span><span class="when-open">Ocultar cambios</span></span></summary>
+              <div class="version-notes">
               <p>Usa <strong>Ejecutar ahora</strong> para probar la generación de Excel de CFDI y Visores sin esperar la descarga mensual. Distingue las opciones para iniciar sesión y crear una cuenta local.</p>
-            </div>
+              </div>
+            </details>
             <a class="version-download version-download-previous" href="https://github.com/joseluisperezflores213-crypto/fiscalcore-descargas/releases/download/v1.0.6-piloto/FiscalCore-Setup-1.0.6.exe">Descargar 1.0.6 <span aria-hidden="true">↓</span></a>
           </article>
-          <article class="version">
-            <div>
-              <h3>FiscalCore 1.0.5</h3>
+          <article class="version version-archive">
+            <details class="version-details">
+              <summary><strong>FiscalCore 1.0.5</strong><span class="version-toggle"><span class="when-closed">Ver cambios</span><span class="when-open">Ocultar cambios</span></span></summary>
+              <div class="version-notes">
               <p>Organiza los Excel de CFDI y Visores en carpetas por expediente y ejercicio.</p>
               <p>Si activas la descarga mensual, FiscalCore consulta los CFDI del mes anterior el día 4 a la 01:00, hora local. Si hay un fallo temporal, reintenta a partir de las 03:00.</p>
-            </div>
+              </div>
+            </details>
             <a class="version-download version-download-previous" href="https://github.com/joseluisperezflores213-crypto/fiscalcore-descargas/releases/download/v1.0.5-piloto/FiscalCore-Setup-1.0.5.exe">Descargar 1.0.5 <span aria-hidden="true">↓</span></a>
           </article>
-          <article class="version">
-            <div>
-              <h3>FiscalCore 1.0.4</h3>
+          <article class="version version-archive">
+            <details class="version-details">
+              <summary><strong>FiscalCore 1.0.4</strong><span class="version-toggle"><span class="when-closed">Ver cambios</span><span class="when-open">Ocultar cambios</span></span></summary>
+              <div class="version-notes">
               <p>Agrega o renueva la e.firma en la misma ventana del contribuyente.</p>
-            </div>
+              </div>
+            </details>
             <a class="version-download version-download-previous" href="https://github.com/joseluisperezflores213-crypto/fiscalcore-descargas/releases/download/v1.0.4-piloto/FiscalCore-Setup-1.0.4.exe">Descargar 1.0.4 <span aria-hidden="true">↓</span></a>
           </article>
-          <article class="version">
-            <div>
-              <h3>FiscalCore 1.0.3</h3>
+          <article class="version version-archive">
+            <details class="version-details">
+              <summary><strong>FiscalCore 1.0.3</strong><span class="version-toggle"><span class="when-closed">Ver cambios</span><span class="when-open">Ocultar cambios</span></span></summary>
+              <div class="version-notes">
               <p>Descarga de XML y visores del SAT, exportación a Excel y avisos de actualizaciones.</p>
-            </div>
+              </div>
+            </details>
             <a class="version-download version-download-previous" href="https://github.com/joseluisperezflores213-crypto/fiscalcore-descargas/releases/download/v1.0.3-piloto/FiscalCore-Setup-1.0.3.exe">Descargar 1.0.3 <span aria-hidden="true">↓</span></a>
           </article>
-          <article class="version">
-            <div>
-              <h3>FiscalCore 1.0.2</h3>
+          <article class="version version-archive">
+            <details class="version-details">
+              <summary><strong>FiscalCore 1.0.2</strong><span class="version-toggle"><span class="when-closed">Ver cambios</span><span class="when-open">Ocultar cambios</span></span></summary>
+              <div class="version-notes">
               <p>Versión anterior del piloto de escritorio.</p>
-            </div>
+              </div>
+            </details>
             <a class="version-download version-download-previous" href="https://github.com/joseluisperezflores213-crypto/fiscalcore-descargas/releases/download/v1.0.2-piloto/FiscalCore-Setup-1.0.2.exe">Descargar 1.0.2 <span aria-hidden="true">↓</span></a>
           </article>
         </div>
@@ -189,7 +254,7 @@
 
     <section class="setup shell" id="instalacion" aria-labelledby="setup-title">
       <h2 id="setup-title">De la descarga al primer expediente</h2>
-      <ol class="steps">
+      <div class="setup-layout"><ol class="steps">
         <li>
           <h3>1. Instala FiscalCore</h3>
           <p>Abre el instalador en una computadora con Windows de 64 bits y sigue las instrucciones.</p>
@@ -202,7 +267,17 @@
           <h3>3. Prueba con un XML</h3>
           <p>Crea un expediente con el RFC y el ejercicio de ejemplo. Importa el XML ficticio para comprobar que aparece en el expediente.</p>
         </li>
-      </ol>
+      </ol><div class="guide-preview" aria-hidden="true">
+        <div class="guide-bar"><img src="marca.svg" alt="" width="25" height="25"><strong>FiscalCore</strong></div>
+        <div class="guide-body">
+          <span class="resource-icon guide-shield"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11zM9 12l2 2 4-4"/></svg></span>
+          <h3>Bienvenido de nuevo</h3>
+          <span class="guide-field">Correo o usuario</span>
+          <span class="guide-field">Contraseña · ••••••••</span>
+          <span class="preview-primary">Entrar</span>
+        </div>
+        <p>Vista del acceso local</p>
+      </div></div>
 
       <aside class="demo" id="ejemplo" aria-labelledby="demo-title">
         <div>
