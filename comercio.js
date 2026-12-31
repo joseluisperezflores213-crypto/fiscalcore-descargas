@@ -1,9 +1,9 @@
 (() => {
   const plans = {
     prueba: { name: "Prueba gratuita · 3 meses", price: "$0 MXN" },
-    mensual: { name: "Licencia mensual · 1 mes", price: "$41.67 MXN" },
-    trimestral: { name: "Licencia trimestral · 3 meses", price: "$125 MXN" },
-    semestral: { name: "Licencia semestral · 6 meses", price: "$250 MXN" },
+    mensual: { name: "Licencia mensual · 1 mes", price: "$70 MXN" },
+    trimestral: { name: "Licencia trimestral · 3 meses", price: "$150 MXN" },
+    semestral: { name: "Licencia semestral · 6 meses", price: "$350 MXN" },
     anual: { name: "Licencia anual · 1 año", price: "$500 MXN" },
   };
   const buttons = [...document.querySelectorAll("button[data-plan]")];
