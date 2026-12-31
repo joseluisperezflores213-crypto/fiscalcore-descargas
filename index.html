@@ -3,12 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Descarga FiscalCore para Windows de 64 bits. Consulta las versiones del piloto, la guía de instalación y los recursos del ecosistema.">
+  <meta name="description" content="Consulta los planes de licencia de FiscalCore y descarga el programa para Windows de 64 bits.">
   <meta name="theme-color" content="#f7f8fc">
   <title>FiscalCore · Programas y descargas para Windows</title>
   <link rel="icon" href="marca.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=workspace10">
+  <link rel="stylesheet" href="styles.css?v=licencias1">
   <script src="theme.js?v=workspace10"></script>
+  <script src="comercio-config.js?v=licencias1" defer></script>
+  <script src="comercio.js?v=licencias1" defer></script>
 </head>
 <body>
   <header class="header">
@@ -19,6 +21,7 @@
       </a>
       <nav class="site-nav" id="site-navigation" aria-label="Navegación principal">
         <a href="#ecosistema">Ecosistema</a>
+        <a href="#planes">Planes y licencias</a>
         <a href="#versiones">Versiones</a>
         <a href="#instalacion">Guía de instalación</a>
       </nav>
@@ -46,7 +49,7 @@
           <div class="hero-actions"><a class="button" href="https://github.com/joseluisperezflores213-crypto/fiscalcore-descargas/releases/download/v1.0.14-piloto/FiscalCore-Setup-1.0.14.exe">
             <span class="download-icon" aria-hidden="true"></span>
             Descargar para Windows
-          </a><a class="button button-outline" href="#programas">Ver el programa <span aria-hidden="true">→</span></a></div>
+          </a><a class="button button-outline" href="#planes">Ver planes <span aria-hidden="true">→</span></a><a class="text-link" href="#programas">Ver el programa</a></div>
           <ul class="environment"><li>Windows de 64 bits</li><li><span class="check-symbol" aria-hidden="true"></span>Datos en tu equipo</li></ul>
           <p class="download-info">Instalador .exe sin firma digital. Windows puede mostrar un aviso de SmartScreen.</p>
         </div>
@@ -131,6 +134,88 @@
           <a class="text-link" href="#ejemplo">Archivo XML de ejemplo <span aria-hidden="true">→</span></a>
         </article>
       </div>
+    </section>
+
+    <section class="plans shell" id="planes" aria-labelledby="plans-title">
+      <h2 id="plans-title">Elige tu licencia de FiscalCore</h2>
+      <p class="section-intro">Accede a las funciones del programa durante el periodo que necesitas. Todos los precios son en pesos mexicanos, con pago único al contratar y sin renovación automática.</p>
+      <p class="commerce-notice" id="commerce-availability" role="status">La compra y la prueba gratuita estarán disponibles cuando se habilite el servicio de licencias.</p>
+
+      <article class="trial-plan" data-plan-card="prueba">
+        <div class="trial-description">
+          <span class="resource-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 21 8v5c0 4.3-6 8-9 9-3-1-9-4.7-9-9V8zM8 12l3 3 5-6"/></svg></span>
+          <div>
+            <h3>Prueba gratuita</h3>
+            <p>Explora todas las funciones durante 3 meses con tu correo verificado. Sin tarjeta bancaria.</p>
+          </div>
+        </div>
+        <div class="trial-price">
+          <span class="plan-price">$0 <small>MXN</small></span>
+          <span class="plan-period">Por 3 meses</span>
+        </div>
+        <button class="button" type="button" data-plan="prueba" aria-pressed="false" disabled>Iniciar prueba</button>
+      </article>
+
+      <div class="plans-grid">
+        <article class="plan-card" data-plan-card="mensual">
+          <h3>Mensual</h3>
+          <span class="plan-price">$41.67 <small>MXN</small></span>
+          <p class="plan-period">Acceso por 1 mes</p>
+          <button class="button button-outline" type="button" data-plan="mensual" aria-pressed="false" disabled>Elegir mensual</button>
+        </article>
+        <article class="plan-card" data-plan-card="trimestral">
+          <h3>Trimestral</h3>
+          <span class="plan-price">$125 <small>MXN</small></span>
+          <p class="plan-period">Acceso por 3 meses</p>
+          <button class="button button-outline" type="button" data-plan="trimestral" aria-pressed="false" disabled>Elegir trimestral</button>
+        </article>
+        <article class="plan-card" data-plan-card="semestral">
+          <h3>Semestral</h3>
+          <span class="plan-price">$250 <small>MXN</small></span>
+          <p class="plan-period">Acceso por 6 meses</p>
+          <button class="button button-outline" type="button" data-plan="semestral" aria-pressed="false" disabled>Elegir semestral</button>
+        </article>
+        <article class="plan-card plan-annual" data-plan-card="anual">
+          <h3>Anual</h3>
+          <span class="plan-price">$500 <small>MXN</small></span>
+          <p class="plan-period">Acceso por 1 año</p>
+          <button class="button" type="button" data-plan="anual" aria-pressed="false" disabled>Elegir anual</button>
+        </article>
+      </div>
+
+      <div class="plans-benefits">
+        <h3>Incluido en el programa</h3>
+        <ul>
+          <li><span class="check-symbol" aria-hidden="true"></span> Expedientes y comprobantes CFDI</li>
+          <li><span class="check-symbol" aria-hidden="true"></span> Descarga de Visores SAT</li>
+          <li><span class="check-symbol" aria-hidden="true"></span> Exportaciones a Excel y PDF</li>
+        </ul>
+        <p>Los papeles de trabajo del paquete están pendientes de publicación.</p>
+      </div>
+
+      <section class="commerce-panel" id="commerce-panel" aria-labelledby="commerce-title" hidden>
+        <h3 id="commerce-title">Continuar con tu licencia</h3>
+        <p id="commerce-description" class="section-intro"></p>
+        <form id="commerce-form" method="post">
+          <label for="commerce-email">Correo de tu cuenta de FiscalCore</label>
+          <input id="commerce-email" name="correo" type="email" autocomplete="email" maxlength="64" placeholder="nombre@correo.com" required>
+          <button class="button" id="commerce-submit" type="submit">Continuar</button>
+        </form>
+        <form id="trial-confirm-form" method="post" hidden>
+          <label for="trial-code">Código de verificación enviado a tu correo</label>
+          <input id="trial-code" name="codigo" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6" required>
+          <button class="button" type="submit">Confirmar prueba</button>
+          <button class="button button-outline" id="trial-change-email" type="button">Cambiar correo</button>
+        </form>
+        <p class="commerce-message" id="commerce-message" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="commerce-panel" id="commerce-results" aria-labelledby="commerce-results-title" hidden>
+        <h3 id="commerce-results-title">Tus pedidos y códigos</h3>
+        <p class="section-intro">Copia tu código de licencia en un lugar seguro. Actívalo desde <strong>Suscripción</strong> en el programa. Estos datos permanecen disponibles en esta pestaña mientras dure la sesión.</p>
+        <div class="commerce-results-list" id="commerce-results-list"></div>
+        <a class="text-link" href="#activacion">Ver cómo activar tu licencia <span aria-hidden="true">→</span></a>
+      </section>
     </section>
 
     <section class="versions" id="versiones" aria-labelledby="versions-title">
